@@ -1,5 +1,5 @@
 {
-  "source_updated_at": "2026-12-06T21:23:25.446733+00:00",
+  "source_updated_at": "2026-12-08T03:08:35.665051+00:00",
   "king_count": 145,
   "completion": {
     "status": "bounded_complete",
@@ -1238,7 +1238,7 @@
       "value_basis": "King County appraised value",
       "legal_description": "POR OF N 1/2 OF S 1/2 OF GL 4 DAF BEG NW COR TR 3 WILSONS ADD TO LK MERIDIAN TH N 89-45-00 E ALG N LN SD PLAT 387.20 FT TH N 22-48-00 W 54.24 FT TO TPOB TH N 89-45-00 E 21.70 FT TH N 22-48-00 W 162.72 FT TH S 89-45-00 W 21.70 FT TH S 22-48-00 E 162.72 FT TO TPOB",
       "tax_status": "X",
-      "tax_due_estimate": 174.58,
+      "tax_due_estimate": 12.22,
       "enrichment_note": "legal description, tax-roll value, tax receivables"
     },
     {
@@ -2017,7 +2017,7 @@
       "legal_description": "LAKE MORTON TRS SELY 1/2",
       "tax_status": "T",
       "tax_due_estimate": 1740.95,
-      "enrichment_note": "legal description, tax receivables"
+      "enrichment_note": "legal description, tax lookup ReadTimeout"
     },
     {
       "parcel_id": "4166600465",
@@ -3035,8 +3035,8 @@
       "value_basis": null,
       "legal_description": "WASHINGTON SQ TOWERS 1 & 2 CONDO PCT UND INT  0.4299",
       "tax_status": "T",
-      "tax_due_estimate": 5298.41,
-      "enrichment_note": "legal description, tax-roll value, tax receivables"
+      "tax_due_estimate": 0.0,
+      "enrichment_note": "legal description, tax receivables"
     },
     {
       "parcel_id": "9332400170",
