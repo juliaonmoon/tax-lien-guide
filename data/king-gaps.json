@@ -1,5 +1,5 @@
 {
-  "source_updated_at": "2026-12-08T03:08:35.665051+00:00",
+  "source_updated_at": "2026-12-09T00:20:23.165066+00:00",
   "king_count": 145,
   "completion": {
     "status": "bounded_complete",
@@ -2017,7 +2017,7 @@
       "legal_description": "LAKE MORTON TRS SELY 1/2",
       "tax_status": "T",
       "tax_due_estimate": 1740.95,
-      "enrichment_note": "legal description, tax lookup ReadTimeout"
+      "enrichment_note": "legal description, tax receivables"
     },
     {
       "parcel_id": "4166600465",
