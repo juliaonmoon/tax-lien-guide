@@ -1,5 +1,5 @@
 {
-  "source_updated_at": "2026-12-14T04:32:17.949232+00:00",
+  "source_updated_at": "2026-12-15T10:54:51.387732+00:00",
   "king_count": 145,
   "completion": {
     "status": "bounded_complete",
@@ -885,7 +885,7 @@
       "value_basis": "King County appraised value",
       "legal_description": "S HALF S HALF NW QTR NW QTR SE QTR STR 18-22-05 EXC E 15 FT FOR 94TH AVE SE; TGW SW QTR NW QTR SE QTR STR 18-22-05 EXC S 660 FT THEREOF & EXC E 335 FT THEREOF",
       "tax_status": "T",
-      "tax_due_estimate": 1722.83,
+      "tax_due_estimate": 0.0,
       "enrichment_note": "legal description, tax receivables"
     },
     {
@@ -2556,7 +2556,7 @@
       "value_basis": "King County appraised value",
       "legal_description": "REDONDO BEACH 1ST PLAT UNREC POR OF GL 2 IN SEC 32-22-04 DAF - BEG AT SW COR OF NE OF SD SEC TH N 89-29-50 E 580.28 FT ALG S LN OF SD SEC TO NXN OF SD LN WITH NXN OF C/L OF 10TH AVE S TH N 00-20-45 E 672.36 FT ALG C/L OF SD RD TH N 89-39-15 W 30 FT TO WLY MGN OF SD RD & POB TH S 89-29-50 W 150.03 FT, TH N 00-20-45 E 98.02 FT TH N 89-29-50 E 54.36 FT TH S 00-15-45 W 78.01 FT TH S 89-29-50 W 95.55 FT TO WLY MGN OF SD RD TH S 00-20-45 W 20 FT TO POB AKA PAR A OF DES MOINES LLA 2000-051 REC #20010105900004",
       "tax_status": "T",
-      "tax_due_estimate": 9135.89,
+      "tax_due_estimate": 2155.42,
       "enrichment_note": "legal description, tax receivables"
     },
     {
