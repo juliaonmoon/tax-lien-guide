@@ -1,5 +1,5 @@
 {
-  "source_updated_at": "2026-12-20T17:51:26.503048+00:00",
+  "source_updated_at": "2026-12-21T21:45:13.116126+00:00",
   "king_count": 145,
   "completion": {
     "status": "bounded_complete",
@@ -827,7 +827,7 @@
       "value_basis": "King County appraised value",
       "legal_description": "CLINKINGBEARDS 1/4 ACRE TRS LESS N 39 FT",
       "tax_status": "T",
-      "tax_due_estimate": 3493.69,
+      "tax_due_estimate": 0.0,
       "enrichment_note": "legal description, tax receivables"
     },
     {
@@ -2901,7 +2901,7 @@
       "value_basis": "King County appraised value",
       "legal_description": "SUNNYSIDE 5-ACRE TRS PARCEL \"C\" SEATTLE SHORT SUBDIVISION NO. 9801327 REC NO. 9807089010 SD SHORT SUBDIVISION DAF- THAT POR OF THE NORTH 1/2 OF TRACT 27 IN SUNNYSIDE FIVE ACRE TRACTS LY WEST OF 47TH AVE S - LESS THE WEST 119.58 FT THOF",
       "tax_status": "T",
-      "tax_due_estimate": 4926.91,
+      "tax_due_estimate": 0.0,
       "enrichment_note": "legal description, tax receivables"
     },
     {
