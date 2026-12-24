@@ -1,5 +1,5 @@
 {
-  "source_updated_at": "2026-12-23T19:42:20.846471+00:00",
+  "source_updated_at": "2026-12-24T19:38:00.927463+00:00",
   "king_count": 145,
   "completion": {
     "status": "bounded_complete",
@@ -2550,8 +2550,8 @@
       "city": "DES MOINES",
       "zip": "98198",
       "property_type": "Vacant(Single-family)                             ",
-      "assessed_value": 290000.0,
-      "land_value": 290000.0,
+      "assessed_value": 43000.0,
+      "land_value": 43000.0,
       "improvement_value": 0.0,
       "value_basis": "King County appraised value",
       "legal_description": "REDONDO BEACH 1ST PLAT UNREC POR OF GL 2 IN SEC 32-22-04 DAF - BEG AT SW COR OF NE OF SD SEC TH N 89-29-50 E 580.28 FT ALG S LN OF SD SEC TO NXN OF SD LN WITH NXN OF C/L OF 10TH AVE S TH N 00-20-45 E 672.36 FT ALG C/L OF SD RD TH N 89-39-15 W 30 FT TO WLY MGN OF SD RD & POB TH S 89-29-50 W 150.03 FT, TH N 00-20-45 E 98.02 FT TH N 89-29-50 E 54.36 FT TH S 00-15-45 W 78.01 FT TH S 89-29-50 W 95.55 FT TO WLY MGN OF SD RD TH S 00-20-45 W 20 FT TO POB AKA PAR A OF DES MOINES LLA 2000-051 REC #20010105900004",
